@@ -36,6 +36,7 @@ GROUPS = [
     }),
     (_text("统计与推断", "Statistics and inference"), {
         "operonsi-statistics": _text("统计分析", "Statistics"),
+        "operonsi-tree-balance": _text("有根树平衡统计", "Rooted tree balance"),
         "operonsi-association": _text("关联分析", "Association"),
         "operonsi-variance-comparison": _text("独立样本方差比检验", "Independent variance ratio test"),
         "operonsi-twosample": _text("双样本检验", "Two-sample tests"),
